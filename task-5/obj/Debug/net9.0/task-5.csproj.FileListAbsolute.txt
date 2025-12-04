@@ -1,0 +1,14 @@
+/Users/jharanabhattarai/Desktop/Week6/task-5/bin/Debug/net9.0/task-5
+/Users/jharanabhattarai/Desktop/Week6/task-5/bin/Debug/net9.0/task-5.deps.json
+/Users/jharanabhattarai/Desktop/Week6/task-5/bin/Debug/net9.0/task-5.runtimeconfig.json
+/Users/jharanabhattarai/Desktop/Week6/task-5/bin/Debug/net9.0/task-5.dll
+/Users/jharanabhattarai/Desktop/Week6/task-5/bin/Debug/net9.0/task-5.pdb
+/Users/jharanabhattarai/Desktop/Week6/task-5/obj/Debug/net9.0/task-5.GeneratedMSBuildEditorConfig.editorconfig
+/Users/jharanabhattarai/Desktop/Week6/task-5/obj/Debug/net9.0/task-5.AssemblyInfoInputs.cache
+/Users/jharanabhattarai/Desktop/Week6/task-5/obj/Debug/net9.0/task-5.AssemblyInfo.cs
+/Users/jharanabhattarai/Desktop/Week6/task-5/obj/Debug/net9.0/task-5.csproj.CoreCompileInputs.cache
+/Users/jharanabhattarai/Desktop/Week6/task-5/obj/Debug/net9.0/task-5.dll
+/Users/jharanabhattarai/Desktop/Week6/task-5/obj/Debug/net9.0/refint/task-5.dll
+/Users/jharanabhattarai/Desktop/Week6/task-5/obj/Debug/net9.0/task-5.pdb
+/Users/jharanabhattarai/Desktop/Week6/task-5/obj/Debug/net9.0/task-5.genruntimeconfig.cache
+/Users/jharanabhattarai/Desktop/Week6/task-5/obj/Debug/net9.0/ref/task-5.dll
